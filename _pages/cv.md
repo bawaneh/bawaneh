@@ -15,16 +15,15 @@ Education
 ======
 * **Ph.D., Industrial Engineering and Operations Research**, University of Illinois Chicago (UIC), *Jan 2024 – Present*  
   , Human-Centered Engineering (HCE) Lab  
-  *Focus:* Human Factors, Extended Reality (VR,AR,MR), Human–Robot Teaming, Virtual Experimentation
-* **Doctoral studies in Systems Engineering**, Oakland University, *2022–2023* (transferred to UIC)
-* **B.S., Computer Information Systems**, Al-Balqa Applied University, *2019*
+  *Focus:* Human Factors, Extended Reality (VR,AR,MR), Human–Robot Teaming, Virtual Expermintation*
+* **Bachelor's in Computer Information Systems**.ALbalqa Applied University *Feb 2016 – June 2019*  
 
 ---
 
 Research Appointments
 ======
 * **Graduate Research Assistant**, Human-Centered Engineering Lab, UIC, *2024 – Present*  
-* **Graduate Research Assistant**, Human-Centered Engineering Lab, Oakland University, *2022–2023*
+  **Graduate Research Assistant**, Human-Centered Engineering Lab, Oakland Univeristy, *2022 – 2024* 
 
 ---
 
@@ -51,10 +50,6 @@ Publications
 
 ---
 
-
-{% include manuscripts.html %}
-
----
 
 Technical Skills
 ======
