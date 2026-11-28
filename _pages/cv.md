@@ -35,6 +35,13 @@ Research Community Leadership
 
 ---
 
+Awards and Honors
+======
+* **First Place, Best Student Paper**, HFES Extended Reality Technical Group, ASPIRE 2026. [UIC department coverage](https://mie.uic.edu/news-stories/students-alum-win-at-human-factors-and-ergonomics-society-meeting/).
+* **Finalist, Alphonse Chapanis Paper Award**, HFES ASPIRE 2026.
+
+---
+
 Publications
 ======
 <ul>{% for post in site.publications reversed %}
