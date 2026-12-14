@@ -1,15 +1,22 @@
-const figureDialog = document.querySelector('dialog');
-const previewImage = figureDialog.querySelector('img');
+const videos = [...document.querySelectorAll('video[data-loop]')];
+const button = document.querySelector('.pause');
+let paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const visible = new Set();
 
-if (typeof figureDialog.showModal === 'function') {
-  document.querySelectorAll('.figure-button').forEach(link => {
-    link.addEventListener('click', event => {
-      event.preventDefault();
-      previewImage.src = link.href;
-      previewImage.alt = link.querySelector('img').alt;
-      figureDialog.showModal();
-    });
+const update = () => {
+  videos.forEach(video => {
+    if (!paused && visible.has(video)) video.play().catch(() => {});
+    else video.pause();
   });
+  button.textContent = paused ? 'Play videos' : 'Pause videos';
+};
 
-  figureDialog.addEventListener('close', () => previewImage.removeAttribute('src'));
-}
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(({ target, isIntersecting }) => visible[isIntersecting ? 'add' : 'delete'](target));
+  update();
+}, { threshold: 0.2 });
+
+videos.forEach(video => observer.observe(video));
+button.hidden = false;
+button.addEventListener('click', () => { paused = !paused; update(); });
+update();

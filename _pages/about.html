@@ -2,125 +2,107 @@
 layout: portfolio-home
 permalink: /
 title: Research portfolio
-description: "Ahmad Albawaneh studies how people communicate and coordinate with automated road users through immersive simulation."
+description: "Ahmad Albawaneh studies how robotaxis and delivery robots should communicate with the people around them, using immersive virtual reality."
 redirect_from:
   - /about/
   - /about.html
 ---
-<header class="top" id="top">
-  <nav class="shell nav" aria-label="Main">
-    <a href="#top" class="wordmark">Ahmad Albawaneh</a>
-    <div class="nav-links"><a href="#research">Research</a><a href="#news">News</a><a href="#publications">Publications</a><a href="{{ '/cv/' | relative_url }}" class="nav-cv">Résumé</a></div>
+<a class="skip" href="#research">Skip to research</a>
+<header class="hero" id="top">
+  <video class="hero-video" data-loop muted loop playsinline preload="metadata" poster="{{ '/images/home/hero.webp' | relative_url }}" aria-label="A scooter rider gets off to clear a fallen scooter that blocks a delivery robot">
+    <source src="{{ '/images/home/hero.mp4' | relative_url }}" type="video/mp4">
+  </video>
+  <nav class="wrap nav" aria-label="Main">
+    <a href="#top" class="name">Ahmad Albawaneh</a>
+    <div><a href="#research">Research</a><a href="#news">News</a><a href="#publications">Publications</a><a href="{{ '/cv/' | relative_url }}">Résumé</a></div>
   </nav>
-  <div class="shell hero">
-    <div>
-      <p class="position">PhD candidate · University of Illinois Chicago</p>
-      <h1>Immersive simulation for <span>safer streets.</span></h1>
-      <p class="lead">I build virtual experiments to study how people communicate and coordinate with robotaxis and delivery robots in shared streets.</p>
-      <p class="lead"><strong>Open to Summer 2027 research internships</strong> in human factors, HCI and human-robot interaction.</p>
-      <div class="links"><a href="#research" class="button">Explore the research</a><a href="mailto:{{ site.author.email }}">Email me</a></div>
+  <div class="wrap hero-body">
+    <div class="hero-text">
+      <h1>A robot can’t make eye contact. How will it talk to us?</h1>
+      <p>I’m a PhD candidate at the University of Illinois Chicago. I build virtual streets and invite people into them, to test how robotaxis and delivery robots should communicate.</p>
+      <div class="actions"><a class="button" href="{{ '/cv/' | relative_url }}">See my résumé</a><a href="mailto:{{ site.author.email }}">Email me</a></div>
+      <p class="open">Open to Summer 2027 research internships</p>
     </div>
-    <figure>
-      <img class="hero-image" src="{{ '/images/research/robotaxi-boarding.webp' | relative_url }}" width="677" height="322" alt="A pedestrian approaches a robotaxi with green boarding cues in a virtual streetscape">
-      <figcaption>Robotaxi boarding experiment · Simulated curbside pickup</figcaption>
-    </figure>
   </div>
+  <div class="wrap hero-foot"><span>AI-generated scene from my prelim talk</span><button type="button" class="pause" hidden>Pause videos</button></div>
 </header>
+
 <main>
-  <section class="section shell" id="news" aria-labelledby="news-title">
-    <div class="section-head"><h2 id="news-title">News</h2></div>
-    <article class="news">
-      <div class="award"><p>December 2026</p><strong>PhD candidate</strong></div>
-      <div class="news-copy">
-        <h3>Passed my PhD preliminary exam</h3>
-        <p>On December 7, I presented my dissertation on using immersive simulation to study how people communicate with automated road users.</p>
-        <img src="{{ '/images/research/prelim-talk.webp' | relative_url }}" width="1200" height="900" style="width:100%;height:auto" alt="Ahmad Albawaneh presenting the dissertation beside two wall displays" loading="lazy">
+  <section class="wrap research" id="research" aria-labelledby="research-title">
+    <h2 id="research-title">Research</h2>
+
+    <article class="study">
+      <video data-loop muted loop playsinline preload="metadata" poster="{{ '/images/home/robotaxi.webp' | relative_url }}" aria-label="Rider’s view in VR: the robotaxi display changes from Wait to Board to AV Operating, Move Away">
+        <source src="{{ '/images/home/robotaxi.mp4' | relative_url }}" type="video/mp4">
+      </video>
+      <div>
+        <h3>When is it safe to board a robotaxi?</h3>
+        <p>There is no driver to say “wait” or “get in”. I put a display on the vehicle that tells riders when to wait, move away or board, then tested it with 24 people walking in VR.</p>
+        <p class="result"><strong>77% fewer</strong> unsafe close approaches, with no detected increase in boarding time.</p>
+        <p class="links"><a href="https://doi.org/10.1109/VRW62533.2024.00050">Read the workshop paper</a><span>Full paper under review</span></p>
       </div>
     </article>
-    <article class="news">
-      <div class="award"><p>HFES ASPIRE 2026</p><strong>First place</strong></div>
-      <div class="news-copy">
-        <h3>Best Student Paper · Extended Reality Technical Group</h3>
-        <p>Our UIC and Hanyang University team studied how posture and steering affect 360° object selection in VR. The paper was also a finalist for the Alphonse Chapanis Paper Award.</p>
-        <div class="links"><a href="https://mie.uic.edu/news-stories/students-alum-win-at-human-factors-and-ergonomics-society-meeting/">Read the UIC department article</a><a href="https://doi.org/10.1177/10711813261505881">Read the paper</a></div>
+
+    <article class="study flip">
+      <video data-loop muted loop playsinline preload="metadata" poster="{{ '/images/home/scooter.webp' | relative_url }}" aria-label="Scooter rider’s view in VR: a delivery robot with a drained battery asks the rider to share power">
+        <source src="{{ '/images/home/scooter.mp4' | relative_url }}" type="video/mp4">
+      </video>
+      <div>
+        <h3>Will people stop to help a robot?</h3>
+        <p>Delivery robots get stuck, and sometimes need a hand. With Honda Research Institute USA, I study how a short message after each e-scooter ride shapes whether riders help, share and yield.</p>
+        <p class="links"><a href="https://doi.org/10.1177/10711813251369370">Read the VR study</a><a href="https://doi.org/10.1177/10711813261475204">Read the online studies</a></p>
       </div>
     </article>
+
+    <p class="next">The third study is coming in 2027.</p>
   </section>
 
-  <section class="section shell projects" id="research" aria-labelledby="research-title">
-    <div class="section-head">
-      <h2 id="research-title">Dissertation research</h2>
-      <p>Three studies move from one person meeting one automated vehicle toward several people sharing the same virtual street.</p>
-    </div>
-    <div class="project-grid">
-      <article class="project">
-        <figure><a class="figure-button" href="{{ '/images/research/robotaxi-interface.webp' | relative_url }}" aria-label="View full robotaxi interface figure"><img src="{{ '/images/research/robotaxi-interface.webp' | relative_url }}" class="interface" width="1400" height="632" alt="Robotaxi displays showing wait, move away and board states" loading="lazy"></a></figure>
-        <div class="project-body"><h3>Safer robotaxi boarding</h3><p>Testing how a phone app and a vehicle-mounted display help riders identify their robotaxi and know when to approach it.</p><div class="links"><a href="https://doi.org/10.1109/VRW62533.2024.00050">IEEE VR workshop paper</a></div></div>
-      </article>
-      <article class="project">
-        <figure><a class="figure-button" href="{{ '/images/research/scooter-simulator.webp' | relative_url }}" aria-label="View full scooter simulator figure"><img src="{{ '/images/research/scooter-demo.webp' | relative_url }}" width="1024" height="608" alt="A person wearing a VR headset at the scooter simulator alongside a virtual delivery robot encounter" loading="lazy"></a></figure>
-        <div class="project-body"><h3>Ride feedback in micromobility</h3><p>With Honda Research Institute USA, I study how ride feedback shapes helping, sharing, and yielding around people and delivery robots.</p><div class="links"><a href="https://doi.org/10.1177/10711813251369370">VR study</a><a href="https://doi.org/10.1177/10711813261475204">Online studies</a></div></div>
-      </article>
-      <article class="project">
-        <div class="project-body"><h3>Several people, one virtual street</h3><p>I am starting to build a multi-user simulation so that more than one person can take part in the same encounter with automated road users.</p><p class="planned">Proposed study</p></div>
-      </article>
-    </div>
-  </section>
-
-  <section class="section works" id="publications" aria-labelledby="publication-title">
-    <div class="shell">
-      <div class="section-head"><h2 id="publication-title">Publications</h2><p><a href="https://scholar.google.com/citations?user=ywoPBf8AAAAJ&amp;hl=en">Google Scholar</a> · <a href="https://orcid.org/0000-0001-8350-6661">ORCID</a></p></div>
-      <div class="works-columns">
-        <div>
-          <h3>Published papers</h3>
-          {% assign published = site.publications | sort: "date" | reverse %}
-          <ul class="publications">
-            {% for paper in published limit: 3 %}
-              {% include portfolio-paper.html paper=paper %}
-            {% endfor %}
-          </ul>
-          {% if published.size > 3 %}
-            <details><summary>Show {{ published.size | minus: 3 }} more papers</summary>
-              <ul class="publications">
-                {% for paper in published offset: 3 %}
-                  {% include portfolio-paper.html paper=paper %}
-                {% endfor %}
-              </ul>
-            </details>
-          {% endif %}
-          <p class="all-publications"><a href="{{ '/publications/' | relative_url }}">Full publications page</a></p>
-        </div>
-        <div id="manuscripts">
-          <h3>Manuscripts in progress</h3>
-          <ul class="paper-list">
-            {% for manuscript in site.data.manuscripts %}
-              <li>
-                <div>
-                  <h4>{{ manuscript.title | escape }}</h4>
-                  <p>{{ manuscript.authors | escape }}</p>
-                  {% if manuscript.note %}<p>{{ manuscript.note | escape }}</p>{% endif %}
-                </div>
-                <span class="status{% if manuscript.status == 'In preparation' %} preparing{% endif %}">{{ manuscript.status | escape }}</span>
-              </li>
-            {% endfor %}
-          </ul>
-        </div>
+  <section class="news" id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <h2 id="news-title">News</h2>
+      <div class="news-grid">
+        <article>
+          <img src="{{ '/images/research/prelim-talk.webp' | relative_url }}" width="1200" height="900" alt="Ahmad Albawaneh presenting beside two wall displays" loading="lazy">
+          <h3>I’m officially a PhD candidate</h3>
+          <p>I passed my preliminary exam on December 7, 2026.</p>
+        </article>
+        <article>
+          <h3>First place, Best Student Paper</h3>
+          <p>HFES Extended Reality Technical Group, ASPIRE 2026. Our UIC and Hanyang University team studied how posture and steering affect selecting objects all around you in VR. It was also a finalist for the Alphonse Chapanis Paper Award.</p>
+          <p class="links"><a href="https://mie.uic.edu/news-stories/students-alum-win-at-human-factors-and-ergonomics-society-meeting/">Read the UIC story</a><a href="https://doi.org/10.1177/10711813261505881">Read the paper</a></p>
+        </article>
       </div>
     </div>
   </section>
 
-  <section class="section shell about" id="about" aria-labelledby="about-title">
-    <img src="{{ '/images/research/ahmad-portrait.webp' | relative_url }}" width="440" height="440" alt="Ahmad Albawaneh" loading="lazy">
-    <div>
-      <h2 id="about-title">About Ahmad</h2>
-      <p>I’m a PhD candidate in Industrial Engineering and Operations Research in UIC’s <a href="https://sites.google.com/view/human-centered-engineering">Human-Centered Engineering Lab</a>, advised by <a href="https://mie.uic.edu/profiles/hyungil-kim/">Dr. Hyungil Kim</a>. I use immersive virtual experiments to study human interaction with emerging technology in transportation and manufacturing.</p>
-      <div class="links"><a href="mailto:{{ site.author.email }}">Email</a><a href="https://linkedin.com/in/ahmadbawaneh">LinkedIn</a><a href="{{ '/cv/' | relative_url }}">Résumé</a></div>
-    </div>
+  <section class="wrap pubs" id="publications" aria-labelledby="publication-title">
+    <h2 id="publication-title">Publications</h2>
+    {% assign published = site.publications | sort: "date" | reverse %}
+    <ul class="publications">
+      {% for paper in published limit: 4 %}
+        {% include portfolio-paper.html paper=paper %}
+      {% endfor %}
+    </ul>
+    <details>
+      <summary>Manuscripts in progress ({{ site.data.manuscripts | size }})</summary>
+      <ul class="publications manuscripts">
+        {% for manuscript in site.data.manuscripts %}
+          <li><span>{{ manuscript.status | escape }}</span><div><b>{{ manuscript.title | escape }}</b><p>{{ manuscript.authors | escape }}{% if manuscript.note %} {{ manuscript.note | escape }}{% endif %}</p></div></li>
+        {% endfor %}
+      </ul>
+    </details>
+    <p class="links"><a href="{{ '/publications/' | relative_url }}">All publications</a><a href="https://scholar.google.com/citations?user=ywoPBf8AAAAJ&amp;hl=en">Google Scholar</a><a href="https://orcid.org/0000-0001-8350-6661">ORCID</a></p>
   </section>
 </main>
-<footer><div class="shell"><span>Ahmad Albawaneh · Chicago, Illinois</span><a href="#top">Back to top</a></div></footer>
-<dialog aria-label="Research figure">
-  <form method="dialog"><button autofocus>Close image</button></form>
-  <img alt="">
-</dialog>
+
+<footer id="about">
+  <div class="wrap about">
+    <img src="{{ '/images/research/ahmad-portrait.webp' | relative_url }}" width="440" height="440" alt="Ahmad Albawaneh" loading="lazy">
+    <div>
+      <h2>Let’s talk</h2>
+      <p>If your team works on how people and automated systems share space, I’d like to hear from you. I work in UIC’s <a href="https://sites.google.com/view/human-centered-engineering">Human-Centered Engineering Lab</a>, advised by <a href="https://mie.uic.edu/profiles/hyungil-kim/">Dr. Hyungil Kim</a>.</p>
+      <div class="actions"><a class="button" href="mailto:{{ site.author.email }}">Email me</a><a href="https://linkedin.com/in/ahmadbawaneh">LinkedIn</a><a href="{{ '/cv/' | relative_url }}">Résumé</a></div>
+    </div>
+  </div>
+</footer>
 <script src="{{ '/assets/js/portfolio-home.js' | relative_url }}" defer></script>
