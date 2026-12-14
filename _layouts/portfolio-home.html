@@ -10,7 +10,7 @@ layout: compress
   {% include head/custom.html %}
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..700&amp;display=swap">
-  <link rel="stylesheet" href="{{ '/assets/css/portfolio-home.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/portfolio-home.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
 </head>
 <body>
   {{ content }}
