@@ -14,16 +14,17 @@ redirect_from:
 Education
 ======
 * **Ph.D., Industrial Engineering and Operations Research**, University of Illinois Chicago (UIC), *Jan 2024 – Present*  
-  , Human-Centered Engineering (HCE) Lab  
-  *Focus:* Human Factors, Extended Reality (VR,AR,MR), Human–Robot Teaming, Virtual Expermintation*
-* **Bachelor's in Computer Information Systems**.ALbalqa Applied University *Feb 2016 – June 2019*  
+  PhD candidate (passed preliminary exam December 2026), Human-Centered Engineering (HCE) Lab  
+  *Focus:* Human Factors, Extended Reality (VR,AR,MR), Human–Robot Teaming, Virtual Experimentation
+* **Doctoral studies in Systems Engineering**, Oakland University, *2022–2023* (transferred to UIC)
+* **B.S., Computer Information Systems**, Al-Balqa Applied University, *2019*
 
 ---
 
 Research Appointments
 ======
 * **Graduate Research Assistant**, Human-Centered Engineering Lab, UIC, *2024 – Present*  
-  **Graduate Research Assistant**, Human-Centered Engineering Lab, Oakland Univeristy, *2022 – 2024* 
+* **Graduate Research Assistant**, Human-Centered Engineering Lab, Oakland University, *2022–2023*
 
 ---
 
@@ -35,6 +36,13 @@ Research Community Leadership
 
 ---
 
+Awards and Honors
+======
+* **First Place, Best Student Paper**, HFES Extended Reality Technical Group, ASPIRE 2026. [UIC department coverage](https://mie.uic.edu/news-stories/students-alum-win-at-human-factors-and-ergonomics-society-meeting/).
+* **Finalist, Alphonse Chapanis Paper Award**, HFES ASPIRE 2026.
+
+---
+
 Publications
 ======
 <ul>{% for post in site.publications reversed %}
@@ -43,6 +51,10 @@ Publications
 
 ---
 
+
+{% include manuscripts.html %}
+
+---
 
 Technical Skills
 ======
