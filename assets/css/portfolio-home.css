@@ -93,3 +93,25 @@ footer { background: var(--asphalt); color: #fff; padding-block: clamp(3.5rem, 7
   .publications li { grid-template-columns: 1fr; gap: .2rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Résumé, publications and paper pages */
+.bar { background: var(--asphalt); color: #fff; }
+.nav [aria-current] { text-decoration: underline; text-decoration-color: var(--robot); text-decoration-thickness: 3px; text-underline-offset: .4em; }
+.doc { padding-block: clamp(2.8rem, 6vw, 5rem); min-height: 65vh; }
+.doc h1 { font-size: clamp(2.3rem, 4vw, 3.4rem); line-height: 1.1; }
+.doc .paper-heading { font-size: clamp(1.8rem, 3vw, 2.6rem); max-width: 26ch; }
+.doc-body { max-width: 62rem; }
+.doc-body > h1, .doc-body > h2 { font-size: 1.6rem; line-height: 1.2; margin: 3rem 0 1rem; }
+.doc-body > p { max-width: 75ch; }
+.doc-body > p { margin-top: 1rem; }
+.doc-body > ul:not(.publications) { padding: 0; list-style: none; }
+.doc-body > ul:not(.publications) > li { padding: .45rem 0; }
+.doc-body .publications { margin-top: 0; }
+.doc .button { display: inline-block; margin-bottom: .8rem; }
+.doc .meta { margin: 1rem 0 1.6rem; color: var(--soft); }
+.back { margin-bottom: 1.2rem; font-weight: 600; }
+.slim { padding-block: 1.8rem; }
+.slim .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem 2rem; }
+.slim div div { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; }
+@media (max-width: 820px) { .bar .nav { flex-direction: column; gap: .5rem; padding-block: 1rem; } }
+@media print { .bar, .slim, .skip { display: none; } .doc { padding: 0; } }

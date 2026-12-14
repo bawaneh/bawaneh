@@ -1,0 +1,29 @@
+---
+layout: portfolio-home
+---
+<a class="skip" href="#content">Skip to content</a>
+<header class="bar">
+  <nav class="wrap nav" aria-label="Main">
+    <a href="{{ '/' | relative_url }}" class="name">Ahmad Albawaneh</a>
+    <div><a href="{{ '/#research' | relative_url }}">Research</a><a href="{{ '/#news' | relative_url }}">News</a><a href="{{ '/publications/' | relative_url }}"{% if page.url == '/publications/' %} aria-current="page"{% endif %}>Publications</a><a href="{{ '/cv/' | relative_url }}"{% if page.url == '/cv/' %} aria-current="page"{% endif %}>Résumé</a></div>
+  </nav>
+</header>
+<main class="wrap doc" id="content">
+  {% if page.collection == 'publications' %}
+    {% assign year = page.date | date: "%Y" %}
+    {% assign title_prefix = year | append: " - " %}
+    <p class="back"><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
+    <h1 class="paper-heading">{{ page.title | remove_first: title_prefix | escape }}</h1>
+    <p class="meta">{{ page.authors | escape }}<br>{{ page.venue | escape }}, {{ year }}</p>
+    {% if page.paperurl %}<p><a class="button" href="{{ page.paperurl | escape }}">Read the paper</a></p>{% endif %}
+  {% else %}
+    <h1>{{ page.title | escape }}</h1>
+  {% endif %}
+  <div class="doc-body">
+    {{ content }}
+    {% if page.collection == 'publications' and page.citation %}<h2>Citation</h2><p>{{ page.citation }}</p>{% endif %}
+  </div>
+</main>
+<footer class="slim">
+  <div class="wrap"><span>Ahmad Albawaneh, Chicago</span><div><a href="mailto:{{ site.author.email }}">Email</a><a href="https://linkedin.com/in/ahmadbawaneh">LinkedIn</a><a href="{{ site.author.googlescholar | escape }}">Google Scholar</a></div></div>
+</footer>

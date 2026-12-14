@@ -1,0 +1,5 @@
+<ul class="publications manuscripts">
+{% for manuscript in site.data.manuscripts %}
+<li><span>{{ manuscript.status | escape }}</span><div><b>{{ manuscript.title | escape }}</b><p>{{ manuscript.authors | escape }}{% if manuscript.note %} {{ manuscript.note | escape }}{% endif %}</p></div></li>
+{% endfor %}
+</ul>

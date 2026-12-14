@@ -85,11 +85,7 @@ redirect_from:
     </ul>
     <details>
       <summary>Manuscripts in progress ({{ site.data.manuscripts | size }})</summary>
-      <ul class="publications manuscripts">
-        {% for manuscript in site.data.manuscripts %}
-          <li><span>{{ manuscript.status | escape }}</span><div><b>{{ manuscript.title | escape }}</b><p>{{ manuscript.authors | escape }}{% if manuscript.note %} {{ manuscript.note | escape }}{% endif %}</p></div></li>
-        {% endfor %}
-      </ul>
+      {% include portfolio-manuscripts.html %}
     </details>
     <p class="links"><a href="{{ '/publications/' | relative_url }}">All publications</a><a href="https://scholar.google.com/citations?user=ywoPBf8AAAAJ&amp;hl=en">Google Scholar</a><a href="https://orcid.org/0000-0001-8350-6661">ORCID</a></p>
   </section>
